@@ -1,0 +1,24 @@
+
+> nextjs-anchor@0.0.0 setup
+> npm run anchor-build && npm run codama:js
+
+
+> nextjs-anchor@0.0.0 anchor-build
+> cd anchor && anchor build
+
+Updating program ids...
+Syncing program ids for the configured cluster (devnet)
+
+Found incorrect program id declaration in "/home/cobster10/CODE/crypto/token-lottery/anchor/programs/vault/src/lib.rs"
+Updated to F3Pgsq9FHEgKUkpvcxsTCJu7ip5hWNSynr8C9EEwBpfT
+
+Found incorrect program id declaration in Anchor.toml for the program `vault`
+Updated to F3Pgsq9FHEgKUkpvcxsTCJu7ip5hWNSynr8C9EEwBpfT
+
+All program id declarations are synced.
+Please rebuild the program to update the generated artifacts.
+
+error: failed to parse lock file at: /home/cobster10/CODE/crypto/token-lottery/anchor/Cargo.lock
+
+Caused by:
+  lock file version 4 requires `-Znext-lockfile-bump`

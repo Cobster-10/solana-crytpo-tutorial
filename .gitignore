@@ -1,0 +1,26 @@
+# Dependencies (reinstall with npm/yarn/pnpm)
+node_modules/
+
+# Rust / Solana / Anchor builds
+target/
+.anchor/
+
+# Next.js / frontend build output
+.next/
+out/
+dist/
+build/
+
+# Local validator and Anchor test ledgers
+test-ledger/
+**/test-ledger/
+
+# Env and secrets
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+*.swp
+*.swo
